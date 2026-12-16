@@ -56,21 +56,11 @@ The source is `data/AviationData.csv`, the NTSB aviation accident database. It h
 
 **Injury risk by make, small vs large**
 
-![Injury risk by make](images/makes_injury_risk.png)
-
 **Large aircraft types**
-
-![Large aircraft types](images/large_types_injury_risk.png)
 
 **Small aircraft types: ten lowest-risk**
 
-![Small aircraft types](images/small_types_injury_risk.png)
-
 **Weather condition**
-
-![Weather](images/factor_weather.png)
-
-More charts are in [images/](images/): destroyed rate by make, phase of flight and number of engines.
 
 ## Recommendations
 
